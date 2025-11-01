@@ -1,0 +1,84 @@
+{
+  "faqs": [
+    {
+      "q": "What is FeedHive?",
+      "a": "FeedHive is an AI-powered social media management platform that helps you create, schedule, publish, and automate content across multiple social media channels."
+    },
+    {
+      "q": "Who uses FeedHive?",
+      "a": "FeedHive is used by individual creators, small businesses, startups, marketing agencies, and social media teams that need AI-assisted content creation and scheduling."
+    },
+    {
+      "q": "What features does FeedHive have?",
+      "a": "Core features include AI content generation, multi-platform scheduling, analytics dashboard, team collaboration, approval workflows, recurring posts, content recycling, and white-label options for agencies."
+    },
+    {
+      "q": "Which platforms does FeedHive support?",
+      "a": "FeedHive supports Instagram, Facebook, TikTok, LinkedIn, YouTube Shorts, Threads, and Reels."
+    },
+    {
+      "q": "What does the AI Assistant do?",
+      "a": "FeedHive's AI Assistant generates social media captions, hashtags, post ideas, and provides engagement or virality suggestions based on best-performing content."
+    },
+    {
+      "q": "Does FeedHive support automation?",
+      "a": "Yes, FeedHive offers full automation including recurring posts, content recycling, scheduled slots, and Zapier/API integrations."
+    },
+    {
+      "q": "What are FeedHive pricing plans?",
+      "a": "Creator: $19/month (4 social accounts), Brand: $29/month (10 accounts, AI features), Business: $99/month (100 accounts, 50 workspaces), Agency: $299/month (500 accounts, white-label)."
+    },
+    {
+      "q": "Is there a free trial?",
+      "a": "Yes, FeedHive provides a 7-day free trial on all plans."
+    },
+    {
+      "q": "What are the pros of FeedHive?",
+      "a": "Easy-to-use UI, powerful automation, AI assistant for content creation, cross-platform posting, and great value for small teams."
+    },
+    {
+      "q": "What are the cons of FeedHive?",
+      "a": "Analytics depth is limited compared to enterprise tools, and mobile app or platform tagging features may be missing."
+    },
+    {
+      "q": "Does FeedHive have team collaboration?",
+      "a": "Yes, it supports multiple users, workspaces, role-based access, and content approval workflows."
+    },
+    {
+      "q": "Can agencies use white-label features?",
+      "a": "Yes, the Agency plan offers white-labeling, custom domains, and branding for client dashboards."
+    },
+    {
+      "q": "What integrations are supported?",
+      "a": "FeedHive integrates with Zapier, custom API/webhooks, and popular social platforms."
+    },
+    {
+      "q": "Where is FeedHive based?",
+      "a": "FeedHive is a Switzerland-based startup founded around 2020."
+    },
+    {
+      "q": "What makes FeedHive different?",
+      "a": "Its AI system is fine-tuned for virality and engagement optimization, helping users produce high-performing posts faster."
+    },
+    {
+      "q": "How do I get started?",
+      "a": "Visit feedhive.com, sign up for a free trial, connect your social accounts, and create your first AI-assisted content plan."
+    },
+    {
+      "q": "How many users trust FeedHive?",
+      "a": "FeedHive is trusted by more than 30,000 businesses, agencies, and creators worldwide."
+    },
+    {
+      "q": "Does FeedHive have analytics?",
+      "a": "Yes, it offers post performance metrics, engagement tracking, and social inbox management."
+    },
+    {
+      "q": "Does FeedHive support video and Reels?",
+      "a": "Yes, FeedHive supports Reels, Shorts, TikTok videos, and carousels with scheduling and posting features."
+    },
+    {
+      "q": "What are the target use cases?",
+      "a": "Content creators, small startups, marketing teams, and agencies looking to scale social content production with AI and automation."
+    }
+  ]
+}
